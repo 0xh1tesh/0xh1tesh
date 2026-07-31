@@ -1,6 +1,6 @@
 # Hitesh 👋
 
-Computer Science student building systems software, security tooling, and 
+Cybersecurity student building systems software, security tooling, and 
 performance-focused engineering projects.
 
 ## Current Work
