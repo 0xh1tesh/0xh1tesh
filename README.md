@@ -15,7 +15,7 @@ performance-focused engineering projects.
 
 Systems programming · Windows internals · Cryptography · Reverse engineering · OSINT
 
-## Stack
+
 
 ## 💻 Tech Stack
 
