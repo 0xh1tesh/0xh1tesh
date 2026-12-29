@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 148">
+<style>@keyframes sweep{to{stroke-dashoffset:-800}}@keyframes blink{50%{opacity:.18}}@media(prefers-reduced-motion:no-preference){.beam{animation:sweep 6s linear infinite}.cursor{animation:blink 2s ease-in-out infinite}}</style>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#203346"/></pattern><path id="wave" d="M380 74h56l12 -14 16 28 21 -48 20 68 18 -34h62l12 -24 18 48 24 -79 24 110 19 -55h70l14 -22 18 44 14 -22H960"/></defs>
+<rect width="960" height="148" rx="14" fill="#0b1421"/><rect x="360" width="600" height="148" fill="url(#grid)"/>
+<g font-family="monospace"><text x="34" y="78" font-size="46" font-weight="bold" fill="#eff6ff">0xh1tesh</text><text x="36" y="113" font-size="16" letter-spacing="3" fill="#65e9cc">SYSTEMS / SECURITY</text></g>
+<path class="cursor" stroke="#65e9cc" stroke-width="6" d="M272 77h26"/>
+<g fill="none" stroke-linejoin="round"><use href="#wave" stroke="#368caa" stroke-width="3"/><use href="#wave" class="beam" stroke="#76ffda" stroke-width="4" stroke-dasharray="150 650" stroke-dashoffset="-180"/></g></svg>

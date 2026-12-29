@@ -1,23 +1,23 @@
-# Hello,Hitesh here 👋
+![0xh1tesh — Systems and Security](./assets/signal.svg)
 
-Cybersecurity student building systems software, security tooling, and 
-performance-focused engineering projects.
+# Hi, I’m Hitesh 👋
 
-## Current Work
+I study computer science and cybersecurity at Amrita in Coimbatore. I like taking things I can’t see directly, like CPU timing jitter or traffic between devices, and building tools that let me watch them in action.
 
-- **Jitterentropy Analysis Dashboard**  C/C++ RNG wrapper and diagnostics 
-  suite around the Jitterentropy library, with a Win32/WebView2 GUI for 
-  real-time entropy visualization and benchmarking.
-- **Cyber Threat Visualizer** Threat intelligence aggregation and 
-  visualization platform.
+I work mostly in **C and C++**. My interests include Windows internals, reverse engineering, cryptography, and open-source intelligence.
 
-## Focus Areas
+## Selected projects
 
-Systems programming · Windows internals · Cryptography · Reverse engineering · OSINT
+### [Cyber Threat Visualizer](https://github.com/0xh1tesh/cyberthreat-visualizer)
+I brought together reports from AbuseIPDB, OTX, and Shodan on an interactive 3D globe so you can explore threat activity across sources in one place.
 
+### [Jitterentropy Analysis Dashboard](https://github.com/0xh1tesh/Jitterentropy-analysis-dashboard)
+I built a Windows dashboard to benchmark a random number generator that uses tiny variations in CPU timing. A C/C++ wrapper streams live measurements to a WebView2 interface.
 
+### [RoadMesh](https://github.com/0xh1tesh/roadmesh)
+Can phones warn nearby drivers about road hazards when there’s no internet? RoadMesh uses a Bluetooth mesh to relay alerts from phone to phone without extra hardware.
 
-## 💻 Tech Stack
+## Tools I use
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
