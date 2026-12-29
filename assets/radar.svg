@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="96" viewBox="0 0 168 96">
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes rise{to{transform:scaleY(.32)}}
+@keyframes relay{to{stroke-dashoffset:-120}}
+@media(prefers-reduced-motion:no-preference){
+.sweep{transform-origin:84px 48px;animation:turn 5s linear infinite}
+.bar{transform-origin:0 48px;animation:rise 1s ease-in-out infinite alternate}
+.link{animation:relay 3s linear infinite}}
+</style>
+<defs><pattern id="g" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" stroke="#203346" fill="none"/></pattern></defs>
+<rect width="168" height="96" rx="12" fill="#0b1421"/><rect width="168" height="96" rx="12" fill="url(#g)"/>
+<g fill="#76ffda"><circle cx="84" cy="48" r="13" fill="none" stroke="#368caa"/><circle cx="84" cy="48" r="26" fill="none" stroke="#368caa"/><circle cx="84" cy="48" r="39" fill="none" stroke="#368caa"/><path stroke="#368caa" d="M40 48h88M84 4v88"/><g class="sweep"><path d="M84 48V9A39 39 0 0 1 114 23Z" opacity=".23"/><path stroke="#76ffda" stroke-width="2" d="M84 48L114 23"/></g><circle cx="63" cy="35" r="3"/><circle cx="95" cy="57" r="3"/><circle cx="106" cy="26" r="3"/></g></svg>

@@ -9,13 +9,30 @@ I work mostly in **C and C++**. My interests include Windows internals, reverse 
 ## Selected projects
 
 ### [Cyber Threat Visualizer](https://github.com/0xh1tesh/cyberthreat-visualizer)
+
+<img align="right" width="144" src="./assets/radar.svg" alt="">
+
 I brought together reports from AbuseIPDB, OTX, and Shodan on an interactive 3D globe so you can explore threat activity across sources in one place.
 
+<br clear="all">
+
+
 ### [Jitterentropy Analysis Dashboard](https://github.com/0xh1tesh/Jitterentropy-analysis-dashboard)
+
+<img align="right" width="144" src="./assets/jitter.svg" alt="">
+
 I built a Windows dashboard to benchmark a random number generator that uses tiny variations in CPU timing. A C/C++ wrapper streams live measurements to a WebView2 interface.
 
+<br clear="all">
+
+
 ### [RoadMesh](https://github.com/0xh1tesh/roadmesh)
+
+<img align="right" width="144" src="./assets/mesh.svg" alt="">
+
 Can phones warn nearby drivers about road hazards when there’s no internet? RoadMesh uses a Bluetooth mesh to relay alerts from phone to phone without extra hardware.
+
+<br clear="all">
 
 ## Tools I use
 
