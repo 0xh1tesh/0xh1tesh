@@ -2,7 +2,7 @@
 
 # Hi, I’m Hitesh 👋
 
-I study computer science and cybersecurity at Amrita in Coimbatore. I like taking things I can’t see directly, like CPU timing jitter or traffic between devices, and building tools that let me watch them in action.
+I study computer science and cybersecurity at Amrita in Coimbatore. I build tools that help me make sense of security data, from global threat reports to the sequence of events behind an AWS incident.
 
 I work mostly in **C and C++**. My interests include Windows internals, reverse engineering, cryptography, and open-source intelligence.
 
@@ -16,21 +16,19 @@ I brought together reports from AbuseIPDB, OTX, and Shodan on an interactive 3D 
 
 <br clear="all">
 
+### [KlaudTrace](https://github.com/0xh1tesh/KlaudTrace)
 
-### [Jitterentropy Analysis Dashboard](https://github.com/0xh1tesh/Jitterentropy-analysis-dashboard)
+<img align="right" width="144" src="./assets/trace.svg" alt="">
 
-<img align="right" width="144" src="./assets/jitter.svg" alt="">
-
-I built a Windows dashboard to benchmark a random number generator that uses tiny variations in CPU timing. A C/C++ wrapper streams live measurements to a WebView2 interface.
+I built KlaudTrace to reconstruct AWS incidents offline. It reads archived CloudTrail logs so I can trace how credentials were used and piece together what happened.
 
 <br clear="all">
 
+### Split and Fuse · Private research
 
-### [RoadMesh](https://github.com/0xh1tesh/roadmesh)
+<img align="right" width="144" src="./assets/fuse.svg" alt="">
 
-<img align="right" width="144" src="./assets/mesh.svg" alt="">
-
-Can phones warn nearby drivers about road hazards when there’s no internet? RoadMesh uses a Bluetooth mesh to relay alerts from phone to phone without extra hardware.
+I’m exploring how to run retrieval-augmented generation (RAG) on edge devices. I built a working implementation and a set of reproducible benchmarks to evaluate the architecture.
 
 <br clear="all">
 
